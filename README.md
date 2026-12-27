@@ -32,3 +32,7 @@ The report uses the Blinkit Grocery Data sample from Kaggle. The outlet matrix c
 - **Power Query** prepares item attributes and outlet information.
 - **DAX** measures summarise sales, item counts and ratings.
 - **Power BI Desktop** connects the filters, category charts and outlet matrix.
+
+## Check the headline number
+
+With all filters cleared, divide the Type 1 sales total by its item count. The rounded figures give 787,550 ÷ 5,577 ≈ 141.21 per record. Repeat for Type 2 and compare the two averages before ranking outlets by total sales.
