@@ -1,67 +1,34 @@
-Blinkit Sales Analytics
+# Blinkit grocery sales analysis
 
-## 1. Project Title / Headline
-🛒 Blinkit Sales Analytics: India's Last Minute App Dashboard A dynamic, interactive data visualization tool built to explore grocery delivery sales performance—focusing on item categories, outlet characteristics, and consumer purchasing preferences.
+[Power BI report](Blinkit-Dashboard.pbix) · [Full-size dashboard](Blinkit-Dashboard.png)
 
-## 2. Short Description / Purpose
-The Blinkit Sales Analytics Dashboard is a visually engaging and analytical Power BI report designed to help users explore and compare sales metrics across different outlet sizes, location tiers, and product categories. The dashboard focuses on highlighting major retail metrics like total sales ($1.20M), average rating (3.92), fat content distribution, and historical outlet establishment trends. This tool is intended for use by retail analysts, supply chain managers, inventory planners, and data-driven strategists who seek to understand consumer behavior and outlet performance in the quick-commerce sector.
+**Which outlet format accounted for the most sales?** Supermarket Type 1 contributed 787.55K of approximately 1.20M in the sample. Its share of sales was close to its share of item records. The difference in total sales is easier to understand once we compare the number of records across formats.
 
-## 3. Tech Stack
-The dashboard was built using the following tools and technologies:
+[![Blinkit sales report showing outlet types, location tiers, item counts and average ratings](Blinkit-Dashboard.png)](Blinkit-Dashboard.png)
 
-📊 Power BI Desktop – Main data visualization platform used for report creation.
+## Compare outlet formats
 
-📂 Power Query – Data transformation and cleaning layer for reshaping and preparing the raw grocery data.
+| Outlet type | Total sales | Item records | Average sales per record |
+| --- | ---: | ---: | ---: |
+| Supermarket Type 1 | 787.55K | 5,577 | 141.21 |
+| Grocery Store | 151.94K | 1,083 | 140.29 |
+| Supermarket Type 2 | 131.48K | 928 | 141.68 |
+| Supermarket Type 3 | 130.71K | 935 | 139.80 |
 
-🧠 DAX (Data Analysis Expressions) – Used for calculated measures, dynamic visuals, and conditional logic to calculate total sales, averages, and item counts.
+The highest and lowest average sales per record differ by just **1.88**. Store-level performance would require a separate comparison using the number of outlets and how long each was operating.
 
-📝 Data Modeling – Relationships established among sales, item, and outlet tables to enable seamless cross-filtering and aggregation.
+## Explore the report
 
-📁 File Format – .pbix for development and .png for dashboard previews.
+1. Download the [PBIX file](Blinkit-Dashboard.pbix) and open it with Power BI Desktop.
+2. Select an outlet size, location tier or item type in the filter panel.
+3. Compare **No of Items** with **Total Sales** in the category chart. The preview shows 1.23K fruit and vegetable records and 1.20K snack food records. Switch to sales before drawing a conclusion about revenue.
+4. Compare the location tiers. In the unfiltered preview, Tier 3 leads at 472.13K, followed by Tier 2 at 393.15K and Tier 1 at 336.40K.
+5. Use the outlet establishment chart to compare sales grouped by the year outlets opened. This does not measure annual sales growth.
 
-## 4. Data Source
-Source: Kaggle (Blinkit Grocery Data).
+## Data and tools
 
-Data contains detailed records of over 9,000 retail items, including details on their fat content, item type, visibility, and sales figures. It also includes comprehensive outlet attributes such as size (Small, Medium, High), location tier (Tier 1, 2, 3), and establishment year (spanning from 2012 to 2022).
+The report uses the Blinkit Grocery Data sample from Kaggle. The outlet matrix covers 8,523 item records. The headline card rounds that count to 9K. The figures describe this dataset and should not be treated as company-wide reporting.
 
-## 5. Features / Highlights
-Business Problem The quick-commerce and grocery delivery industry operates on thin margins and high volumes, yet operators often lack an intuitive way to identify which product categories and store setups yield the highest returns. Key questions such as: Which outlet types generate the most sales? Are consumers preferring low-fat or regular products? How does outlet location (Tier 1 vs Tier 3) affect revenue? ... are difficult to answer quickly with raw spreadsheet data.
-
-Goal of the Dashboard To deliver an interactive visual tool that:
-
-Enables users to explore grocery sales globally across the Blinkit network.
-
-Supports decisions such as inventory stocking, outlet expansion, and marketing focus.
-
-Uncovers trends in consumer health preferences and store format efficiency.
-
-Walkthrough of Key Visuals
-
-Key KPIs (Top Left): Quick-glance cards showing Total Sales ($1.20M), Average Sales ($140), Total Number of Items (9K), and Average Customer Rating (3.92).
-
-Filter Panel (Left): Interactive slicers let users filter all visuals globally by Outlet Size, Outlet Location (Tier), and specific Item Types.
-
-Outlet Establishment (Line Chart): Tracks the growth of outlet establishments over a decade, highlighting a massive spike in growth around 2018.
-
-Fat Content by Outlet & Overall (Donut/Bar Charts): Compares "Low Fat" vs. "Regular" item sales, helping identify health-conscious purchasing trends across Tier 1, Tier 2, and Tier 3 locations.
-
-Item Type Distribution (Bar Chart): Ranks product categories, revealing that Fruits and Vegetables (1.23K) and Snack Foods (1.20K) are the top-selling items.
-
-Outlet Size & Location (Donut & Funnel Chart): Visualizes the distribution of Medium, Small, and High outlet sizes, alongside Tier 1, 2, and 3 geographical performance.
-
-Outlet Type Matrix (Table): Compares store formats (Supermarket Type 1, 2, 3, and Grocery Store) against Total Sales, No. of Items, and Rating. It clearly highlights Supermarket Type 1 as the dominant revenue driver ($787.55K).
-
-Business Impact & Insights
-
-Inventory Optimization: Supply chain managers can ensure high-demand categories like Fruits/Vegetables and Snack Foods are prioritized in warehousing and delivery routes.
-
-Strategic Expansion: By seeing the dominance of Tier 3 locations and Supermarket Type 1 formats, business developers can strategically plan future outlet structures.
-
-Consumer Preference Tracking: The breakdown of Low Fat vs. Regular items allows for targeted marketing campaigns and product procurement based on regional dietary trends.
-
-
-
-## 6. Dashboard Demo:-
-   Here is a look at the interactive dashboard:
-   
-   ![Blinkit Sales Dashboard](https://raw.githubusercontent.com/rajchavan00/Blinkit-Dashboard-Power-bi-/refs/heads/main/Blinkit-Dashboard.png)
+- **Power Query** prepares item attributes and outlet information.
+- **DAX** measures summarise sales, item counts and ratings.
+- **Power BI Desktop** connects the filters, category charts and outlet matrix.
