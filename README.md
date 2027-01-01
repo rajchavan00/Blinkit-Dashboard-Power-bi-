@@ -6,6 +6,14 @@
 
 [![Blinkit sales report showing outlet types, location tiers, item counts and average ratings](Blinkit-Dashboard.png)](Blinkit-Dashboard.png)
 
+
+## Project brief
+
+- **Objective** — Compare sales across outlet types, locations and product categories.
+- **Why it matters** — A format can lead in total sales simply because it has more item records.
+- **Approach** — Read the totals together with record counts and average sales per record.
+- **End goal** — Use the dashboard to explain what drives the ranking in this sample.
+
 ## Compare outlet formats
 
 | Outlet type | Total sales | Item records | Average sales per record |
